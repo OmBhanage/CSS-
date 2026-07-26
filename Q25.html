@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+    height: 50px;
+    width: 100px;
+    margin: 15px;
+}
+ .box1{
+    width: 100px;
+    margin: 15px; 
+ }
+        .container1{
+            display: flex;
+            flex-direction: row;
+        }
+
+         .container2{
+            display: flex;
+            flex-direction: column;
+        }
+         .container3{
+            display: flex;
+            flex-direction: row-reverse;
+        }
+
+         .container4{
+            display: flex;
+            flex-direction: column-reverse;
+        }
+
+         .container5{
+            display: flex;
+            justify-content: flex-start;
+        }
+
+         .container6{
+            display: flex;
+            justify-content: flex-end;
+        }
+
+         .container7{
+            display: flex;
+            justify-content: center;
+        }
+
+         .container8{
+            display: flex;
+            justify-content: space-around;
+        }
+         .container9{
+            display: flex;
+            justify-content: space-between;
+        }
+         .container10{
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .container11{
+            display: flex;
+            align-items: flex-start;
+            height: 300px;
+        }
+        .container12{
+            display: flex;
+            align-items: flex-end;
+             height: 300px;
+        }
+
+        .container13{
+            display: flex;
+            align-items: stretch;
+             height: 300px;
+        }
+
+        .container14{
+            display: flex;
+            flex-wrap: nowrap;
+        }
+        .container15{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .container16{
+            display: flex;
+            flex-wrap: wrap-reverse;
+        }
+        .container17{
+            display: flex;
+            height: 100px;
+        }
+
+        .container18{
+            display: flex;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h3>1.Flex Direction-Row</h3>
+    <div  class="container1" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+     <h3>2.Flex Direction-Column</h3>
+    <div  class="container2" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+     <h3>3.Flex Direction-Row-reverse</h3>
+    <div  class="container3" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+     <h3>4.Flex Direction-Column reverse</h3>
+    <div  class="container4" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+     <h3>5.Justify Content-flex start</h3>
+    <div  class="container5" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+     
+    <h3>6.Justify Content-flex end</h3>
+    <div  class="container6" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+    
+     <h3>7.Justify Content-center</h3>
+    <div  class="container7" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+   
+     <h3>8.Justify Content-flex around</h3>
+    <div  class="container8" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>9.Justify Content-flex between</h3>
+    <div  class="container9" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>10.Justify Content-flex evenly</h3>
+    <div  class="container10" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+     
+    <h3>11.Align Items-flex start</h3>
+    <div  class="container11" style="background-color: gray;" height="300px";>
+     <div  class="box1" style="background-color: red;">Box1</div>
+     <div class="box1" style="background-color: blue;">Box2</div>
+     <div class="box1" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>12.Align Items-flex end</h3>
+    <div  class="container12" style="background-color: gray;">
+     <div  class="box1" style="background-color: red;">Box1</div>
+     <div class="box1" style="background-color: blue;">Box2</div>
+     <div class="box1" style="background-color:yellow;">Box3</div>
+    </div>
+
+ <h3>13.Align Items-stretch</h3>
+    <div  class="container13" style="background-color: gray;">
+     <div  class="box1" style="background-color: red;">Box1</div>
+     <div class="box1" style="background-color: blue;">Box2</div>
+     <div class="box1" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>14.flex wrap-nowrap</h3>
+    <div  class="container14" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>15.flex wrap-wrap</h3>
+    <div  class="container15" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+
+    <h3>15.flex wrap-reverse</h3>
+    <div  class="container16" style="background-color: gray;">
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+     <div  class="box" style="background-color: red;">Box1</div>
+     <div class="box" style="background-color: blue;">Box2</div>
+     <div class="box" style="background-color:yellow;">Box3</div>
+    </div>
+  
+      <h3>17.Order</h3>
+   <div class="container17" style="display: flex; background-color: gray;">
+    <div class="box1" style="background-color: red; order: 2;">Box1</div>
+    <div class="box1" style="background-color: blue; order: 3;">Box2</div>
+    <div class="box1" style="background-color: yellow; order: 1;">Box3</div>
+    </div>
+
+       <h3>18.Grow</h3>
+   <div class="container17" style="display: flex; background-color: gray;">
+    <div class="box1" style="background-color: red; flex-grow: 1;">Box1</div>
+    <div class="box1" style="background-color: blue; flex-grow: 2;">Box2</div>
+    <div class="box1" style="background-color: yellow; flex-grow: 3;">Box3</div>
+    </div>
+
+
+</body>
+</html>
